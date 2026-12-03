@@ -26,10 +26,10 @@
     "name": "The Long Invest",
     "totalCalls": 3281,
     "firstCalls": 140,
-    "hitRate3m": 0.4049586776859504,
-    "hitRate3mN": 121,
-    "avgExcess3m": -0.01727028013818715,
-    "generatedAt": "2026-10-03",
+    "hitRate3m": 0.41044776119402987,
+    "hitRate3mN": 134,
+    "avgExcess3m": -0.023727568742653853,
+    "generatedAt": "2026-12-03",
     "avatar": "/avatars/thelonginvest.jpg"
   },
   {
